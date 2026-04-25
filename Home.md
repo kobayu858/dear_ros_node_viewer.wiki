@@ -1,3 +1,5 @@
+**Note: This documentation is provisional. It will be rewritten as the official version when this fork is merged into the upstream repository.**
+
 # Agnocast Features
 
 https://github.com/kobayu858/dear_ros_node_viewer/tree/add_agnocast_view
