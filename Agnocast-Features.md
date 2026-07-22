@@ -134,7 +134,6 @@ In addition to the options documented in the original Wiki, this version adds:
 
 | Option | Default | Description |
 |--------|---------|-------------|
-| `--save_only <bool>` | `False` | Batch mode: analyze the live ROS 2 graph and save output files (`.dot`, Mermaid HTML, node/topic/component lists) without launching the GUI. |
 | `--disable_agnocast <bool>` | `False` | Skip all Agnocast querying/annotation. Nodes and edges are treated as standard ROS 2. |
 | `--agnocast_max_workers <int>` | `8` | Maximum number of concurrent `ros2 topic info_agnocast` CLI calls during runtime resolution. |
 | `--log_file <path>` | *(XDG default)* | Path to also save logs to. See **Logging** below. Pass an empty string (`""`) to disable file logging. |
